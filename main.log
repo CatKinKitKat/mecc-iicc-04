@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026/Arch Linux) (preloaded format=xelatex 2026.12.7)  9 DEC 2026 21:52
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026/Arch Linux) (preloaded format=xelatex 2026.12.7)  9 DEC 2026 21:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -231,8 +231,10 @@ File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
 \g__graphics_track_int=\count298
 \g__pdfannot_backend_int=\count299
 \g__pdfannot_backend_link_int=\count300
+) (./main.aux
+Package babel Info: 'portuguese' activates 'portuges' shorthands.
+(babel)             Reported on input line 8.
 )
-No file main.aux.
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 17.
@@ -255,8 +257,7 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 17.
 LaTeX Font Info:    ... okay on input line 17.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 17.
 LaTeX Font Info:    ... okay on input line 17.
-Package babel Info: 'portuguese' activates 'portuges' shorthands.
-(babel)             Reported on input line 17.
+
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
 *geometry* verbose mode - [ preamble ] result:
@@ -292,11 +293,9 @@ Package babel Info: 'portuguese' activates 'portuges' shorthands.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 Package hyperref Info: Link coloring OFF on input line 17.
+(./main.out) (./main.out)
 \@outlinefile=\write3
 \openout3 = `main.out'.
-
-
-Package hyperref Warning: Rerun to get /PageLabels entry.
 
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <12> on input line 20.
@@ -308,30 +307,23 @@ File: assets/zotero_share.png Graphic file (type bmp)
 <assets/zotero_share.png>
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <10.95> on input line 34.
-[1
+ [1
 
-] [2] (./main.aux)
+] [2] [3] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  C990EC1660B7C7981BBD4419F6812B0B;1405.
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 8210D964EEAF39F5B0B89707EDD3D4FE;1628.
  ) 
 Here is how much of TeX's memory you used:
- 9620 strings out of 469569
- 151614 string characters out of 5464930
- 583184 words of memory out of 5000000
- 38181 multiletter control sequences out of 15000+600000
+ 9631 strings out of 469569
+ 151734 string characters out of 5464930
+ 588072 words of memory out of 5000000
+ 38186 multiletter control sequences out of 15000+600000
  631805 words of font info for 62 fonts, out of 8000000 for 9000
  374 hyphenation exceptions out of 8191
- 72i,6n,79p,253b,347s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,6n,79p,253b,349s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (2 pages).
+Output written on main.pdf (3 pages).
